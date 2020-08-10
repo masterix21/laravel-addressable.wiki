@@ -1,4 +1,4 @@
-This packages adds addresses functionality to any Laravel Eloquent Model. It's like a swiss-knife, but for the addresses.
+This packages adds addresses abilities to any Laravel Eloquent Model. It's like a swiss-knife, but for the addresses.
 
 ## Support me
 
