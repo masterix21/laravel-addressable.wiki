@@ -1,4 +1,4 @@
-# Installation 
+## Installation 
 
 You can install the package via composer:
 
@@ -11,7 +11,7 @@ Next, you must publish the migrations files and the config
 php artisan vendor:publish --provider "Masterix21\Addressable\AddressableServiceProvider"
 ```
 
-# How to use with your models 
+## How to use with your models 
 
 The package has three built-in traits: `HasAddresses`, `HasBillingAddresses` and `HasShippingAddresses`.
 
